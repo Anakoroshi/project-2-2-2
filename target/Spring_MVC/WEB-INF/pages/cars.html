@@ -2,10 +2,10 @@
 <html lang="en" xmlns:th="http://www.thymeleaf.org">
 <head>
     <meta charset="UTF-8">
-    <title>Title</title>
+    <title>Cars</title>
 </head>
 <body>
-<h2>Car</h2>
+<h2>Cars List</h2>
 <table border="1">
     <thead>
     <tr>
@@ -15,7 +15,7 @@
     </tr>
     </thead>
     <tbody>
-        <tr th:each="car : ${cars}">
+    <tr th:each="car : ${cars}">
         <td th:text="${car.model}"></td>
         <td th:text="${car.year}"></td>
         <td th:text="${car.color}"></td>
