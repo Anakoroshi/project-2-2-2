@@ -16,10 +16,10 @@ public class CarServiceImpl implements CarService {
     );
 
     @Override
-    public List<Car> getCars(Integer i) {
-        if (i == null || i >= cars.size()) {
+    public List<Car> getCars(Integer count) {
+        if (count == null || count >= cars.size()) {
         return cars;
         }
-        return cars.subList(0, i);
+        return cars.subList(0, count);
     }
 }
